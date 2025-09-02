@@ -1,1 +1,2 @@
 # Unstop-Internship-Automation
+A smart web application built with HTML, CSS, JavaScript, Python, and Flask that parses resumes to identify domain expertise and logs into the Unstop platform to search for top internship opportunities based on preferred locations. This project streamlines internship searching by combining resume analysis, web automation, and an intuitive user interface, reducing manual effort and improving career targeting.
